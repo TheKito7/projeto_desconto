@@ -1,0 +1,23 @@
+#geral{
+    width: 500px;
+    min-height: 600px;
+    margin: 20PX auto;
+}
+
+H3{
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+
+}
+form{
+    background-color: beige;
+    padding: 5px;
+    border-radius: 8px;
+
+}
+button{
+    width: 100px;
+    height: 300px;
+    cursor: pointer;
+}
